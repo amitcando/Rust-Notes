@@ -1,0 +1,62 @@
+Rust is a low level language.
+
+Rust is a statically typed language
+
+Rust is a compile language
+
+Rust use .rs extension
+
+For running rust code use "rustc file.rs" and rustc create file.exe in same folder so use "./file.exe" to excute the code
+
+Rust have two print statement print! (Print and stay in same line) and println! (Print and go to next new line)
+
+rustc is the official Rust compiler that translates Rust source code into native machine code, developed by the Rust Project and released under Apache 2.0/MIT licenses.
+
+Cargo is Rust's official package manager and build system, responsible for managing dependencies, compiling code, running tests, and producing distributable packages, all defined through a project's cargo.toml manifest.
+
+variables are create using "let" keyword for ex- let x = 5; 
+
+By default all variables are immutable in rust
+
+we can make mutable using mut keyword for example - let mut x = 5;
+
+always add mut keyword before variable name
+
+First, you aren’t allowed to use mut with constants. Constants aren’t just immutable by default—they’re always immutable. You declare constants using the const keyword instead of the let keyword, and the type of the value must be annotated. 
+
+Data Types -
+    1. Scalar Types - A scalar type represents a single value. Rust has four primary scalar types: integers, floating-point numbers, Booleans, and characters.
+        - Integer Types - An integer is a number without a fractional component. 
+            
+            Length	Signed	Unsigned
+            8-bit	i8	u8
+            16-bit	i16	u16
+            32-bit	i32	u32
+            64-bit	i64	u64
+            128-bit	i128	u128
+            Architecture-dependent	isize	usize
+
+            signed variant can store numbers from −(2n − 1) to 2n − 1 − 1 inclusive, where n is the number of bits that variant uses. So, an i8 can store numbers from −(27) to 27 − 1, which equals −128 to 127.
+            Unsigned variants can store numbers from 0 to 2n − 1, so a u8 can store numbers from 0 to 28 − 1, which equals 0 to 255.
+
+        - Floating-Point Types
+
+            Rust also has two primitive types for floating-point numbers, which are numbers with decimal points. Rust’s floating-point types are f32 and f64, which are 32 bits and 64 bits in size, respectively. The default type is f64 because on modern CPUs, it’s roughly the same speed as f32 but is capable of more precision. All floating-point types are signed.
+
+        - The Boolean Type
+
+            Boolean type in Rust has two possible values: true and false. Booleans are one byte in size. The Boolean type in Rust is specified using bool.
+
+        - The Character Type
+
+            Rust’s char type is the language’s most primitive alphabetic type.
+
+    2. Compound Types - Compound types can group multiple values into one type. Rust has two primitive compound types: tuples and arrays.
+        
+        - The Tuple Type
+            A tuple is a general way of grouping together a number of values with a variety of types into one compound type. Tuples have a fixed length: Once declared, they cannot grow or shrink in size.
+
+        - The Array Type
+            Another way to have a collection of multiple values is with an array. Unlike a tuple, every element of an array must have the same type. Unlike arrays in some other languages, arrays in Rust have a fixed length.
+
+            
